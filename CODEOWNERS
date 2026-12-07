@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @vivaanjv-lab
+/src/backend/database.py      @vivaanjv-lab
+/src/backend/routers/auth.py  @vivaanjv-lab
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @vivaanjv-lab
